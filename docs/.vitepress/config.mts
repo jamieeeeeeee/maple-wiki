@@ -14,6 +14,7 @@ export default defineConfig({
           { text: '例行功課', link: '/routine-checklist' },
           { text: '職業攻略', link: '/class-guides' },
           { text: '公會城', link: '/guild-castle' },
+          { text: '實用工具', link: '/tools' },
         ],
       },
     ],
