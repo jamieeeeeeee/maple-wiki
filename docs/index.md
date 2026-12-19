@@ -14,3 +14,4 @@
 ## 遊戲系統
 
 - [公會城個人研究](./guild-castle.md)
+- [傳授技能與角色卡](./link-skills-and-union.md)

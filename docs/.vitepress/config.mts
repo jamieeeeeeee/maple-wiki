@@ -20,6 +20,7 @@ export default defineConfig({
         text: '遊戲系統',
         items: [
           { text: '公會城個人研究', link: '/guild-castle' },
+          { text: '傳授技能與角色卡', link: '/link-skills-and-union' },
         ],
       },
     ],
