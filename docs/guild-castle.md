@@ -1,4 +1,4 @@
-# 公會城
+# 公會城個人研究
 
 - **個人研究**：台版 **v284 OVERDRIVE** 起，同帳號角色共用研究進度。 [官方系統改善](https://beanfun-event.beanfun.com/EventAD_Mobile/EventAD?eventAdId=20389)
 - **研究時間**：從零開始，點滿恢復方塊相關研究約 **33 週**，點滿全部個人研究約 **136 週**。 [antiTrava（qoo18105）的估算與攻略](https://forum.gamer.com.tw/C.php?bsn=7650&snA=1035400)

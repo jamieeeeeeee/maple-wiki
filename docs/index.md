@@ -13,4 +13,4 @@
 
 ## 遊戲系統
 
-- [公會城](./guild-castle.md)
+- [公會城個人研究](./guild-castle.md)

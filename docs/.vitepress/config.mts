@@ -19,7 +19,7 @@ export default defineConfig({
       {
         text: '遊戲系統',
         items: [
-          { text: '公會城', link: '/guild-castle' },
+          { text: '公會城個人研究', link: '/guild-castle' },
         ],
       },
     ],
