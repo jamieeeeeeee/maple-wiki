@@ -9,5 +9,8 @@
 - [練等地圖推薦](./training-maps.md)
 - [例行功課](./routine-checklist.md)
 - [職業攻略](./class-guides.md)
-- [公會城](./guild-castle.md)
 - [實用工具](./tools.md)
+
+## 遊戲系統
+
+- [公會城](./guild-castle.md)

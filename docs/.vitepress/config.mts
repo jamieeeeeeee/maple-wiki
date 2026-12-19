@@ -13,8 +13,13 @@ export default defineConfig({
           { text: '練等地圖推薦', link: '/training-maps' },
           { text: '例行功課', link: '/routine-checklist' },
           { text: '職業攻略', link: '/class-guides' },
-          { text: '公會城', link: '/guild-castle' },
           { text: '實用工具', link: '/tools' },
+        ],
+      },
+      {
+        text: '遊戲系統',
+        items: [
+          { text: '公會城', link: '/guild-castle' },
         ],
       },
     ],
