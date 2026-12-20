@@ -17,4 +17,5 @@
 
 - [練等地圖推薦](./training-maps.md)
 - [職業攻略](./class-guides.md)
+- [靈魂武器](./soul-weapon.md)
 - [實用工具](./tools.md)

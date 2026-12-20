@@ -25,6 +25,7 @@ export default defineConfig({
         items: [
           { text: '練等地圖推薦', link: '/training-maps' },
           { text: '職業攻略', link: '/class-guides' },
+          { text: '靈魂武器', link: '/soul-weapon' },
           { text: '實用工具', link: '/tools' },
         ],
       },
