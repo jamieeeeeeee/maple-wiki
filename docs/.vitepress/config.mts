@@ -8,12 +8,9 @@ export default defineConfig({
   themeConfig: {
     sidebar: [
       {
-        text: '主題專欄',
+        text: '每周每日清單',
         items: [
-          { text: '練等地圖推薦', link: '/training-maps' },
           { text: '例行功課', link: '/routine-checklist' },
-          { text: '職業攻略', link: '/class-guides' },
-          { text: '實用工具', link: '/tools' },
         ],
       },
       {
@@ -21,6 +18,14 @@ export default defineConfig({
         items: [
           { text: '公會城個人研究', link: '/guild-castle' },
           { text: '傳授技能與角色卡', link: '/link-skills-and-union' },
+        ],
+      },
+      {
+        text: '主題專欄',
+        items: [
+          { text: '練等地圖推薦', link: '/training-maps' },
+          { text: '職業攻略', link: '/class-guides' },
+          { text: '實用工具', link: '/tools' },
         ],
       },
     ],

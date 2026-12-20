@@ -4,14 +4,17 @@
 
 供個人查閱的楓之谷知識庫。主題專欄會隨需求逐步新增。
 
-## 主題專欄
+## 每周每日清單
 
-- [練等地圖推薦](./training-maps.md)
 - [例行功課](./routine-checklist.md)
-- [職業攻略](./class-guides.md)
-- [實用工具](./tools.md)
 
 ## 遊戲系統
 
 - [公會城個人研究](./guild-castle.md)
 - [傳授技能與角色卡](./link-skills-and-union.md)
+
+## 主題專欄
+
+- [練等地圖推薦](./training-maps.md)
+- [職業攻略](./class-guides.md)
+- [實用工具](./tools.md)
