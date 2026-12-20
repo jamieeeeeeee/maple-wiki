@@ -19,6 +19,7 @@ export default defineConfig({
           { text: '公會城個人研究', link: '/guild-castle' },
           { text: '傳授技能與角色卡', link: '/link-skills-and-union' },
           { text: '靈魂武器', link: '/soul-weapon' },
+          { text: '專業技術名匠速成', link: '/profession-training' },
         ],
       },
       {
@@ -26,6 +27,7 @@ export default defineConfig({
         items: [
           { text: '練等地圖推薦', link: '/training-maps' },
           { text: '職業攻略', link: '/class-guides' },
+          { text: 'BOSS 資訊索引', link: '/boss-index' },
           { text: '實用工具', link: '/tools' },
         ],
       },
