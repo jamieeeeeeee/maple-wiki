@@ -21,3 +21,4 @@
 - [職業攻略](./class-guides.md)
 - [BOSS 資訊索引](./boss-index.md)
 - [實用工具](./tools.md)
+- [楓之谷交易最佳化計算機](./trade-calculator.md)

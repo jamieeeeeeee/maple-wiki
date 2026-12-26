@@ -29,6 +29,7 @@ export default defineConfig({
           { text: '職業攻略', link: '/class-guides' },
           { text: 'BOSS 資訊索引', link: '/boss-index' },
           { text: '實用工具', link: '/tools' },
+          { text: '楓之谷交易最佳化計算機', link: '/trade-calculator' },
         ],
       },
     ],

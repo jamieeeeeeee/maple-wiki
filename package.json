@@ -1,17 +1,24 @@
 {
   "name": "maple-wiki-site",
+  "type": "module",
   "version": "0.1.0",
   "private": true,
   "engines": {
     "node": ">=22"
   },
   "scripts": {
+    "test": "node --experimental-strip-types --test tests/trade.test.ts",
+    "typecheck": "vue-tsc --noEmit",
     "docs:dev": "vitepress dev docs --host 127.0.0.1",
     "docs:build": "vitepress build docs",
     "docs:preview": "vitepress preview docs --host 127.0.0.1"
   },
   "devDependencies": {
-    "vitepress": "1.6.4"
+    "@types/node": "22.20.8",
+    "typescript": "5.9.3",
+    "vitepress": "1.6.4",
+    "vue": "3.5.47",
+    "vue-tsc": "3.1.8"
   },
   "overrides": {
     "vitepress": {
